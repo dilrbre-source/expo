@@ -40,7 +40,7 @@
     "folder-hash": "^4.0.4",
     "fs-extra": "^11.2.0",
     "getenv": "^2.0.0",
-    "glob": "^13.0.0",
+    "glob": "^15.0.14",
     "inquirer": "^8.2.2",
     "jsondiffpatch": "^0.4.1",
     "junit-report-builder": "^5.1.2",
